@@ -2,7 +2,7 @@
 
 A clean, responsive weather application built with React and Vite. Search for any city and get real-time weather information with a modern, minimal interface.
 
-## Features
+## Feature
 
 - **Real-time Weather Data** - Get current temperature, weather conditions, and more using OpenWeather API
 - **City Search** - Easily search for weather in any city worldwide
